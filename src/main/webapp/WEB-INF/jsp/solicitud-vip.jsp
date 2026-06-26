@@ -1338,7 +1338,7 @@
     });
 
     // ── AUTOCOMPLETADO GEOAPIFY ──
-    var GEOAPIFY_KEY = 'TU_API_KEY_AQUI';
+    var GEOAPIFY_KEY = '703fe3d6909d40f182ea23685c0a4714';
     var timeouts = {};
     var indiceActivo = {};
 
